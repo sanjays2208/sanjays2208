@@ -1,16 +1,65 @@
-## Hi there 👋
+# Hi, I'm Sanjay S
 
-<!--
-**sanjays2208/sanjays2208** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science and Business Systems undergraduate at
+Sri Sairam Engineering College, Chennai.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Interested in Data Analytics, Business Intelligence and Software Development.
+- Internship experience in Data Analytics and Web Development.
+- Passionate about transforming data into meaningful business insights.
+- Interested in learning new technologies and developing practical solutions.
+
+## Technical Skills
+
+| Category | Skills |
+|---|---|
+| Programming | Java, C, Python (Basics) |
+| Databases | SQL, MySQL |
+| Data Analytics | Microsoft Excel, Power BI |
+| Web Development | HTML, CSS, JavaScript (Basics) |
+| Application Development | Flutter |
+| CS Fundamentals | DSA, DBMS, OOP |
+
+## Featured Projects
+
+### Transport Demand Analysis
+Analyzes simulated public transport data using SQL and
+Microsoft Excel to identify passenger demand, peak travel
+hours, route performance and delays.
+
+[View Repository](https://github.com/sanjays2208/transport-demand-analysis)
+
+### Simple Calculator
+A basic web calculator using HTML, CSS and JavaScript
+to perform arithmetic operations.
+
+[View Repository](https://github.com/sanjays2208/javascript-calculator) |
+[Live Demo](https://sanjays2208.github.io/javascript-calculator/)
+
+### Weather App
+A Flutter-based weather application integrating the
+OpenWeatherMap API to display current weather conditions.
+
+## Currently Learning
+
+- SQL for Data Analytics
+- Power Query and DAX
+- Business Intelligence and Data Visualization
+
+## Soft Skills
+
+- Analytical Thinking
+- Problem-Solving
+- Communication
+- Teamwork
+- Adaptability
+
+## Areas of Interest
+
+Data Analytics | Business Intelligence | Software Development
+
+## Connect with Me
+
+- Email: sanjays210712@gmail.com
+- Location: Chennai, Tamil Nadu, India
